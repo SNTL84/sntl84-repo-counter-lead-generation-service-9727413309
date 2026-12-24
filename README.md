@@ -49,7 +49,7 @@ A self-updating, zero-maintenance repository dashboard that pulls live stats str
 <!-- REPO_COUNT_END -->
 
 <!-- TIMESTAMP_START -->
-> 🕐 *Last updated: **24 Dec 2026 · 18:30 UTC** · Auto-refreshes every 4 hours via GitHub Actions*
+> 🕐 *Last updated: **24 Dec 2026 · 23:59 UTC** · Auto-refreshes every 4 hours via GitHub Actions*
 <!-- TIMESTAMP_END -->
 
 ---
